@@ -63,7 +63,7 @@
     "ai": "4.3.10",
     "aws4fetch": "^1.0.20",
     "babel-plugin-react-compiler": "^19.0.0-beta-3229e95-20250315",
-    "better-auth": "1.2.4",
+    "better-auth": "1.4.9",
     "class-variance-authority": "^0.7.1",
     "client-only": "^0.0.1",
     "clsx": "^2.1.1",
